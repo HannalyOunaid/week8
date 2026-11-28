@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,400;0,500;1,400&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f3f3f3;
+    font-family: 'Roboto', sans-serif;
+    color: #222;
+    padding: 25px 15px;
+}
+
+
+.cv-container {
+    width: 100%;
+    max-width: 900px;
+    min-height: 1050px;
+    background-color: white;
+    margin: 0 auto;
+    padding: 55px 85px;
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 25px;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.profile-photo {
+    width: 165px;
+    height: 165px;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+
+
+.about {
+    max-width: 510px;
+    margin-bottom: 35px;
+}
+
+.section-title,
+.main-title {
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    font-style: italic;
+}
+
+.me-text {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+
+.education {
+    max-width: 510px;
+    margin-bottom: 35px;
+}
+
+
+.experience {
+    max-width: 510px;
+    margin-bottom: 35px;
+}
+
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 145px 1fr;
+    align-items: start;
+    margin-bottom: 17px;
+}
+
+.date {
+    font-size: 15px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+}
+
+.details strong {
+    font-weight: normal;
+}
+
+.details small {
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 3px;
+}
+
+
+hr {
+    border: none;
+    border-top: 1px solid #999;
+    margin: 40px -30px;
+}
+
+
+.bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 55px;
+    row-gap: 25px;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.bottom-grid ul {
+    list-style: none;
+}
+
+.bottom-grid li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.bottom-grid li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 9px;
+    height: 9px;
+    background-color: #888;
+    border-radius: 50%;
+}
+
+
+.contact {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 10px;
+}
+
+.contact .main-title {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-left: 0;
+    margin-bottom: 13px;
+    font-size: 15px;
+}
+
+.contact-list li::before {
+    display: none;
+}
+
+.icon {
+    color: #888;
+    font-size: 22px;
+    width: 23px;
+    text-align: center;
+}
+
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .cv-container {
+        width: 100%;
+        max-width: 360px;
+        min-height: auto;
+        padding: 30px 24px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0;
+        margin-bottom: 25px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .profile-photo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .about {
+        margin-bottom: 25px;
+    }
+
+    .section-title,
+    .main-title {
+        font-size: 16px;
+    }
+
+    .about-me {
+        font-size: 12px;
+    }
+
+    .education,
+    .experience {
+        margin-bottom: 25px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 85px 1fr;
+        margin-bottom: 13px;
+    }
+
+    .date,
+    .details {
+        font-size: 11px;
+    }
+
+    .details small {
+        font-size: 10px;
+    }
+
+    hr {
+        margin: 25px 0;
+    }
+
+    .bottom-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 10px;
+    }
+
+    .bottom-grid li {
+        font-size: 11px;
+        margin-bottom: 10px;
+    }
+
+    .contact {
+        grid-column: 1;
+        justify-self: center;
+    }
+
+    .contact-list li {
+        font-size: 11px;
+        gap: 12px;
+    }
+
+    .icon {
+        font-size: 18px;
+    }
+}
